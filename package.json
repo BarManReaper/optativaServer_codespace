@@ -1,10 +1,10 @@
 {
-  "name": "optativaserver_codespace",
+  "name": "servidorwebnode_cs",
   "version": "1.0.0",
-  "description": "",
+  "description": "Un servidor web amb node.js amb autenticació.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
@@ -17,4 +17,5 @@
     "url": "https://github.com/BarManReaper/optativaServer_codespace/issues"
   },
   "homepage": "https://github.com/BarManReaper/optativaServer_codespace#readme"
+
 }
